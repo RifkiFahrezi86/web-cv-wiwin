@@ -574,7 +574,7 @@ function App() {
               </div>
               <p className="hero-name">Wiwin Ashari</p>
               <h1 id="hero-title">
-                Keselamatan di lapangan.
+                Keselamatan dan kesehatan kerja.
                 <span>Ketepatan dalam operasional.</span>
               </h1>
               <p className="hero-lead">
