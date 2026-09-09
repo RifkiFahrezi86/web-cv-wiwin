@@ -520,7 +520,7 @@ function App() {
             <span className="brand-mark">WA</span>
             <span className="brand-copy">
               <strong>Wiwin Ashari</strong>
-              <small>Safety Office &amp; Operational</small>
+              <small>Safety Officer &amp; Operational</small>
             </span>
           </a>
 
@@ -570,7 +570,7 @@ function App() {
             <div className="hero-copy reveal">
               <div className="hero-kicker">
                 <span className="status-dot" aria-hidden="true" />
-                Safety Office &amp; Operational
+                Safety Officer &amp; Operational
               </div>
               <p className="hero-name">Wiwin Ashari</p>
               <h1 id="hero-title">
